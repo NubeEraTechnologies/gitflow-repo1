@@ -1,1 +1,3 @@
 Hello from trunk (version 0.1)
+Line from develop branch
+Login feature: basic form
